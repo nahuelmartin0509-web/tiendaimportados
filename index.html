@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Importado Multimedia | Tienda Online — Pantallas Multimedia y Car Audio a todo el país</title>
+  <meta name="description" content="Tienda online oficial de Importado Multimedia. Pantallas Android QLED, CarPlay y Android Auto inalámbrico, kits específicos por vehículo y accesorios con envío a toda Argentina.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       1. BARRA SUPERIOR DE PROMOCIONES
+  ============================================================ -->
+  <div class="promo-topbar" role="region" aria-label="Promociones vigentes">
+    <div class="promo-topbar-inner">
+      <span class="promo-topbar-item">
+        <span class="promo-dot" aria-hidden="true"></span>
+        Envíos a todo el país
+      </span>
+      <span class="promo-sep" aria-hidden="true">|</span>
+      <span class="promo-topbar-item promo-highlight">
+        15% OFF abonando por transferencia
+      </span>
+      <span class="promo-sep" aria-hidden="true">|</span>
+      <span class="promo-topbar-item">
+        Cuotas sin interés
+      </span>
+      <span class="promo-sep" aria-hidden="true">|</span>
+      <span class="promo-topbar-item">
+        Soporte técnico de instalación incluido
+      </span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       2. HEADER / NAVEGACIÓN + BUSCADOR + CARRITO
+  ============================================================ -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo-link" aria-label="Importado Multimedia Tienda Inicio">
+        <img src="assets/LOGO.png" alt="Importado Multimedia Logo" class="logo-img">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#promos" class="nav-link">Promos</a></li>
+          <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+          <li><a href="#envios" class="nav-link">Envíos</a></li>
+          <li><a href="#instalacion-ia" class="nav-link">Instalación</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="header-search" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="header-search-input"
+            class="header-search-input"
+            placeholder="Buscar pantalla, auto o modelo..."
+            aria-label="Buscador rápido de productos"
+          >
+        </div>
+
+        <a href="#catalogo" class="btn-header-cta">VER CATÁLOGO</a>
+
+        <button type="button" class="cart-trigger" id="cart-trigger" aria-label="Abrir carrito de compras">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO / PORTADA NACIONAL
+  ============================================================ -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg">
+      <img src="assets/BANNER.jpg" alt="Interior de vehículo con pantalla multimedia Android de Importado Multimedia" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        TIENDA ONLINE OFICIAL · ARGENTINA
+      </div>
+      <h1 class="hero-title">
+        PANTALLAS MULTIMEDIA Y<br>
+        <span class="hero-title-accent">CAR AUDIO</span><br>
+        CON ENVÍO A TODO EL PAÍS
+      </h1>
+      <p class="hero-sub">
+        Equipá tu auto desde cualquier provincia. Pantallas Android QLED, CarPlay y Android Auto inalámbrico, kits específicos Plug &amp; Play y asesoramiento técnico incluido en tu compra.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn btn-primary">
+          EXPLORAR CATÁLOGO
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#envios" class="btn btn-ghost">COTIZAR ENVÍO A MI PROVINCIA</a>
+      </div>
+      <div class="hero-mini-stats">
+        <div class="hero-stat">
+          <strong>15% OFF</strong>
+          <span>Transferencia Bancaria</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>6 Cuotas</strong>
+          <span>Sin interés con tarjetas</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>Plug &amp; Play</strong>
+          <span>Soporte post-venta incluido</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST / CONFIANZA DE COMPRA ONLINE
+  ============================================================ -->
+  <section class="trust-strip" aria-label="Garantías de compra">
+    <div class="container trust-strip-grid">
+      <div class="trust-strip-item">
+        <span class="trust-strip-icon" aria-hidden="true">🛡️</span>
+        <div>
+          <strong>Compra Protegida</strong>
+          <span>Garantía oficial de 12 meses</span>
+        </div>
+      </div>
+      <div class="trust-strip-item">
+        <span class="trust-strip-icon" aria-hidden="true">🚚</span>
+        <div>
+          <strong>Despacho en 24 hs</strong>
+          <span>Embalaje reforzado con seguimiento</span>
+        </div>
+      </div>
+      <div class="trust-strip-item">
+        <span class="trust-strip-icon" aria-hidden="true">🔌</span>
+        <div>
+          <strong>Conexión Plug &amp; Play</strong>
+          <span>Sin cortar cables originales</span>
+        </div>
+      </div>
+      <div class="trust-strip-item">
+        <span class="trust-strip-icon" aria-hidden="true">⭐</span>
+        <div>
+          <strong>+500 Clientes Reales</strong>
+          <span>Asesoramiento técnico post-venta</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. SECCIÓN DE PROMOCIONES DESTACADAS
+  ============================================================ -->
+  <section id="promos" class="promos-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="label-tag">BENEFICIOS EXCLUSIVOS TIENDA WEB</p>
+        <h2 class="section-title">PROMOCIONES <span>DESTACADAS</span></h2>
+      </div>
+
+      <div class="promos-grid">
+        <article class="promo-card promo-card--featured">
+          <div class="promo-badge">COMBO IMPERDIBLE</div>
+          <div class="promo-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="28" height="28">
+              <rect x="2" y="4" width="20" height="13" rx="2"></rect>
+              <path d="M8 21h8M12 17v4"></path>
+            </svg>
+          </div>
+          <h3>Combo Pantalla + Cámara de Retroceso HD</h3>
+          <p>Llevando cualquier pantalla Android 9" o 10" sumá tu cámara HD visión nocturna con precio promocional y kit de cables.</p>
+          <a href="#catalogo" class="promo-link" data-filter-jump="universales">Ver pantallas en combo →</a>
+        </article>
+
+        <article class="promo-card">
+          <div class="promo-badge promo-badge--green">AHORRO INMEDIATO</div>
+          <div class="promo-icon-wrap promo-icon-wrap--green" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="28" height="28">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <h3>15% OFF Transferencia Bancaria</h3>
+          <p>El descuento se aplica automáticamente en cada producto y en el checkout demo al elegir Transferencia Bancaria.</p>
+          <a href="#catalogo" class="promo-link" data-filter-jump="all">Ver precios con descuento →</a>
+        </article>
+
+        <article class="promo-card">
+          <div class="promo-badge promo-badge--magenta">COBERTURA NACIONAL</div>
+          <div class="promo-icon-wrap promo-icon-wrap--magenta" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="28" height="28">
+              <rect x="1" y="3" width="15" height="13" rx="1"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <h3>Envío gratis en compras mayores a $350.000</h3>
+          <p>Despachamos a todo el país por Andreani o Correo Argentino con código de seguimiento y embalaje reforzado.</p>
+          <a href="#envios" class="promo-link">Calcular envío ahora →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. CATÁLOGO CON 10 ARTÍCULOS EN VENTA
+  ============================================================ -->
+  <section id="catalogo" class="catalog-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="label-tag">TIENDA ONLINE · STOCK DISPONIBLE</p>
+        <h2 class="section-title">CATÁLOGO DE <span>PRODUCTOS</span></h2>
+        <p class="section-desc">Seleccioná tu pantalla universal, kit específico por modelo o accesorio. Todos los precios muestran el valor de lista, transferencia (15% OFF) y cuotas sin interés.</p>
+      </div>
+
+      <!-- Barra de filtros y búsqueda -->
+      <div class="catalog-controls">
+        <div class="catalog-tabs" id="catalog-tabs" role="tablist" aria-label="Filtrar por categoría">
+          <button type="button" class="cat-tab active" data-category="all" role="tab" aria-selected="true">Todos (10)</button>
+          <button type="button" class="cat-tab" data-category="universales" role="tab" aria-selected="false">Pantallas Universales</button>
+          <button type="button" class="cat-tab" data-category="kits" role="tab" aria-selected="false">Kits Específicos</button>
+          <button type="button" class="cat-tab" data-category="accesorios" role="tab" aria-selected="false">Accesorios</button>
+        </div>
+
+        <div class="catalog-search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="catalog-search" placeholder="Filtrar por modelo (ej. Hilux, Cronos, 208, QLED)..." autocomplete="off">
+          <button type="button" id="catalog-search-clear" class="catalog-search-clear" aria-label="Limpiar filtro" hidden>&times;</button>
+        </div>
+      </div>
+
+      <div class="catalog-results-meta">
+        <span id="catalog-count-label">Mostrando 10 de 10 productos</span>
+        <span class="coupon-hint">Cupón demo disponible en carrito: <code>IMPORTADO10</code></span>
+      </div>
+
+      <!-- Grilla de productos (renderizada por JS) -->
+      <div class="products-grid" id="products-grid"></div>
+
+      <!-- Botón Ver más productos -->
+      <div class="catalog-more-wrap" id="catalog-more-wrap" hidden>
+        <button type="button" class="btn btn-ghost catalog-more-btn" id="catalog-more-btn">
+          VER MÁS PRODUCTOS
+        </button>
+      </div>
+
+      <div class="catalog-empty" id="catalog-empty" hidden>
+        <p>No encontramos productos que coincidan con tu búsqueda.</p>
+        <button type="button" class="btn btn-ghost" id="reset-filters-btn">Ver todos los productos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. COTIZADOR DE COSTOS DE ENVÍO (INTERACTIVO)
+  ============================================================ -->
+  <section id="envios" class="shipping-section">
+    <div class="container">
+      <div class="shipping-wrapper">
+        <div class="shipping-info">
+          <p class="label-tag">LOGÍSTICA NACIONAL</p>
+          <h2 class="section-title">COTIZÁ TU ENVÍO<br><span>A TODO EL PAÍS</span></h2>
+          <p class="shipping-desc">Ingresá tu Código Postal o elegí tu provincia para conocer costos y plazos estimados en el acto. Podés seleccionar la opción que prefieras y se aplicará directo en tu carrito.</p>
+
+          <form id="shipping-form" class="shipping-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="shipping-province">Provincia / Zona</label>
+                <select id="shipping-province" required>
+                  <option value="CABA">CABA (Ciudad Autónoma de Buenos Aires)</option>
+                  <option value="GBA">GBA (Gran Buenos Aires)</option>
+                  <option value="Buenos Aires Interior">Buenos Aires (Interior)</option>
+                  <option value="Córdoba">Córdoba</option>
+                  <option value="Santa Fe">Santa Fe / Rosario</option>
+                  <option value="Mendoza">Mendoza</option>
+                  <option value="Tucumán">Tucumán</option>
+                  <option value="Santiago del Estero">Santiago del Estero</option>
+                  <option value="Salta / Jujuy">Salta / Jujuy / NOA</option>
+                  <option value="Entre Ríos / Corrientes">Entre Ríos / Corrientes / NEA</option>
+                  <option value="Patagonia">Patagonia (Neuquén / Río Negro / Chubut / Santa Cruz)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="shipping-cp">Código Postal (opcional)</label>
+                <input type="text" id="shipping-cp" maxlength="8" placeholder="Ej. 5000, 1425, 2000">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary shipping-submit">CALCULAR COSTO DE ENVÍO</button>
+          </form>
+        </div>
+
+        <div class="shipping-results-panel" id="shipping-results-panel">
+          <div class="shipping-results-header">
+            <span class="shipping-zone-badge" id="shipping-zone-badge">Zona seleccionada: CABA</span>
+            <span class="shipping-free-note" id="shipping-free-note">Envío gratis desde $350.000</span>
+          </div>
+          <div class="shipping-options-list" id="shipping-options-list">
+            <!-- Opciones renderizadas dinámicamente -->
+          </div>
+          <div class="caba-install-banner" id="caba-install-offer">
+            <div>
+              <strong>🔧 ¿Estás en CABA? Sumá instalación profesional</strong>
+              <p>Instalación limpia sin cortar cables en nuestro punto de CABA. Consultá disponibilidad y valor según tu vehículo.</p>
+            </div>
+            <a
+              href="https://api.whatsapp.com/send/?phone=5491172193223&text=Hola!%20Estoy%20en%20CABA%20y%20quiero%20cotizar%20un%20equipo%20con%20instalaci%C3%B3n"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp-sm"
+            >
+              Cotizar con instalación
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. ESPACIO RESERVADO PARA VIDEO EXPLICATIVO CON IA
+  ============================================================ -->
+  <section id="instalacion-ia" class="ai-video-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="label-tag">INSTALACIÓN SIN COMPLICACIONES EN CUALQUIER PROVINCIA</p>
+        <h2 class="section-title">¿COMPRÁS DESDE EL INTERIOR? <span>TE MOSTRAMOS CÓMO SE INSTALA</span></h2>
+      </div>
+
+      <div class="ai-video-grid">
+        <!-- Recuadro 16:9 reservado para Video Explicativo con IA -->
+        <div class="ai-player-frame" role="region" aria-label="Espacio reservado para video explicativo con Inteligencia Artificial">
+          <div class="ai-player-topbar">
+            <span class="ai-badge">
+              <span class="ai-spark" aria-hidden="true">✦</span>
+              MÓDULO RESERVADO · VIDEO IA
+            </span>
+            <span class="ai-ratio">16:9 HD</span>
+          </div>
+
+          <div class="ai-player-screen">
+            <button type="button" class="ai-play-btn" id="ai-play-btn" aria-label="Previsualización de espacio reservado para video explicativo con IA">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+                <polygon points="6 3 20 12 6 21 6 3"></polygon>
+              </svg>
+            </button>
+            <h3 class="ai-screen-title">ESPACIO RESERVADO PARA VIDEO EXPLICATIVO CON IA</h3>
+            <p class="ai-screen-desc">
+              Aquí irá un video generado con Inteligencia Artificial mostrando paso a paso lo sencillo que es instalar la pantalla en tu vehículo (conexión plug &amp; play sin cortar cables originales) y cómo funciona nuestro soporte técnico personalizado incluido con tu compra.
+            </p>
+            <div class="ai-timeline-mock" aria-hidden="true">
+              <span class="ai-time">00:00</span>
+              <div class="ai-progress-track">
+                <div class="ai-progress-fill"></div>
+              </div>
+              <span class="ai-time">01:45</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 puntos clave al costado -->
+        <div class="ai-pillars">
+          <article class="ai-pillar-card">
+            <div class="ai-pillar-num">01</div>
+            <div>
+              <h3>Instalación simple Plug &amp; Play</h3>
+              <p>Todos los kits específicos incluyen ficha original adaptadora y marco exacto. No se corta ningún cable de fábrica y mantenés los comandos al volante.</p>
+            </div>
+          </article>
+
+          <article class="ai-pillar-card">
+            <div class="ai-pillar-num">02</div>
+            <div>
+              <h3>Soporte técnico post-venta por WhatsApp</h3>
+              <p>Si la instalás vos o tu electricista de confianza en tu ciudad, nuestro equipo técnico te guía en vivo por WhatsApp ante cualquier consulta de conexión.</p>
+            </div>
+          </article>
+
+          <article class="ai-pillar-card">
+            <div class="ai-pillar-num">03</div>
+            <div>
+              <h3>Garantía oficial en todo el país</h3>
+              <p>Cada equipo se testea antes de despachar y cuenta con garantía oficial de Importado Multimedia válida en las 24 jurisdicciones de Argentina.</p>
+            </div>
+          </article>
+
+          <a href="https://api.whatsapp.com/send/?phone=5491172193223&text=Hola!%20Quiero%20consultar%20por%20instalaci%C3%B3n%20y%20env%C3%ADo%20al%20interior" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-lg ai-wa-btn">
+            Consultar soporte técnico por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. FOOTER (DATOS ORIGINALES + MEDIOS DE PAGO Y ENVÍOS)
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-top-inner">
+        <div class="footer-brand">
+          <img src="assets/LOGO.png" alt="Importado Multimedia Logo" class="footer-logo">
+          <p>Especialistas en estéreos Android, CarPlay y tecnología automotor de última generación. Ahora con tienda online y envíos a toda la Argentina.</p>
+          <a href="https://instagram.com/importadomultimedia" target="_blank" rel="noopener noreferrer" class="footer-instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            @importadomultimedia
+          </a>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#promos">Promociones</a></li>
+            <li><a href="#catalogo">Catálogo Online</a></li>
+            <li><a href="#envios">Cotizador de Envíos</a></li>
+            <li><a href="#instalacion-ia">Instalación Plug &amp; Play</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>📍 Buenos Aires, Argentina (Envíos a todo el país)</p>
+          <p>🕒 Lunes a Viernes · 9 a 18 hs</p>
+          <p>📧 info@importadomultimedia.com</p>
+          <a href="https://api.whatsapp.com/send/?phone=5491172193223&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank" rel="noopener noreferrer" class="footer-wa">
+            💬 Escribir por WhatsApp
+          </a>
+        </div>
+
+        <div class="footer-payments">
+          <h4>Medios de Pago y Envíos</h4>
+          <div class="footer-badges-grid">
+            <span class="pay-badge">VISA / MasterCard</span>
+            <span class="pay-badge">Mercado Pago</span>
+            <span class="pay-badge pay-badge--accent">15% OFF Transferencia</span>
+            <span class="pay-badge">Andreani</span>
+            <span class="pay-badge">Correo Argentino</span>
+            <span class="pay-badge">Moto CABA/GBA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Importado Multimedia. Todos los derechos reservados.</p>
+        <p>Propuesta de evolución E-Commerce · Maqueta interactiva de demostración</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODAL DETALLE DE PRODUCTO
+  ============================================================ -->
+  <div class="modal-backdrop" id="product-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-card modal-card--product">
+      <button type="button" class="modal-close" id="pm-close" aria-label="Cerrar detalle">&times;</button>
+      <div class="pm-grid">
+        <div class="pm-media" id="pm-media"></div>
+        <div class="pm-body">
+          <span class="pm-category" id="pm-category"></span>
+          <h3 class="pm-title" id="pm-title"></h3>
+          <p class="pm-compat" id="pm-compat"></p>
+          <div class="pm-pricing">
+            <div class="pm-price-transfer">
+              <span class="pm-price-label">15% OFF Transferencia:</span>
+              <strong id="pm-transfer-price"></strong>
+            </div>
+            <div class="pm-price-list">
+              <span>Precio de lista: <strong id="pm-list-price"></strong></span>
+              <span id="pm-installments"></span>
+            </div>
+          </div>
+
+          <!-- Tabs de información: Especificaciones / Cómo queda / Instalación -->
+          <div class="pm-tabs" role="tablist" aria-label="Información del producto">
+            <button type="button" class="pm-tab active" data-pm-tab="specs" role="tab" aria-selected="true">Especificaciones</button>
+            <button type="button" class="pm-tab" data-pm-tab="fitment" role="tab" aria-selected="false">Cómo queda en tu auto</button>
+            <button type="button" class="pm-tab" data-pm-tab="install" role="tab" aria-selected="false">Cómo se instala</button>
+          </div>
+
+          <div class="pm-tab-panel" id="pm-panel-specs">
+            <ul class="pm-specs" id="pm-specs"></ul>
+          </div>
+
+          <div class="pm-tab-panel" id="pm-panel-fitment" hidden>
+            <div class="pm-fitment-card">
+              <div class="pm-fitment-preview">
+                <img src="assets/BANNER.jpg" alt="Vista previa de pantalla multimedia instalada en tablero" class="pm-fitment-bg">
+                <div class="pm-fitment-overlay">
+                  <span class="pm-fitment-badge" id="pm-fitment-badge">Calce OEM de fábrica</span>
+                </div>
+              </div>
+              <p class="pm-fitment-text" id="pm-fitment-text"></p>
+            </div>
+          </div>
+
+          <div class="pm-tab-panel" id="pm-panel-install" hidden>
+            <div class="pm-install-meta" id="pm-install-meta"></div>
+            <ol class="pm-install-steps" id="pm-install-steps"></ol>
+          </div>
+
+          <div class="pm-actions">
+            <button type="button" class="btn btn-primary" id="pm-add-btn">AGREGAR AL CARRITO</button>
+            <a
+              href="https://api.whatsapp.com/send/?phone=5491172193223"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp-sm"
+              id="pm-wa-install-btn"
+            >
+              Cotizar con instalación
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       7. CARRITO LATERAL (SLIDE-OVER DRAWER)
+  ============================================================ -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-drawer-header">
+      <div>
+        <h3>Tu Carrito</h3>
+        <span class="cart-drawer-sub" id="cart-drawer-sub">0 artículos seleccionados</span>
+      </div>
+      <button type="button" class="modal-close" id="cart-close" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-items-container">
+      <!-- Items renderizados por JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <!-- Cupón -->
+      <div class="cart-coupon-box">
+        <label for="cart-coupon-input" class="sr-only">Código de cupón</label>
+        <input type="text" id="cart-coupon-input" placeholder="Cupón de descuento (ej. IMPORTADO10)">
+        <button type="button" id="cart-coupon-apply">Aplicar</button>
+      </div>
+      <p class="cart-coupon-feedback" id="cart-coupon-feedback"></p>
+
+      <!-- Envío rápido dentro del carrito -->
+      <div class="cart-shipping-mini">
+        <div class="cart-shipping-mini-head">
+          <span>Envío estimado</span>
+          <select id="cart-province-select" aria-label="Provincia para envío en carrito">
+            <option value="CABA">CABA</option>
+            <option value="GBA">GBA</option>
+            <option value="Buenos Aires Interior">Bs. As. Interior</option>
+            <option value="Córdoba">Córdoba</option>
+            <option value="Santa Fe">Santa Fe</option>
+            <option value="Mendoza">Mendoza</option>
+            <option value="Tucumán">Tucumán</option>
+            <option value="Santiago del Estero">Sgo. del Estero</option>
+            <option value="Salta / Jujuy">Salta / Jujuy</option>
+            <option value="Entre Ríos / Corrientes">Entre Ríos / Corrientes</option>
+            <option value="Patagonia">Patagonia</option>
+          </select>
+        </div>
+        <div id="cart-shipping-options" class="cart-shipping-options"></div>
+      </div>
+
+      <!-- Totales -->
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Subtotal (lista)</span>
+          <span id="cart-subtotal">$0</span>
+        </div>
+        <div class="cart-total-row cart-discount-row" id="cart-coupon-row" hidden>
+          <span>Cupón aplicado</span>
+          <span id="cart-coupon-amount">-$0</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Envío</span>
+          <span id="cart-shipping-amount">$0</span>
+        </div>
+        <div class="cart-total-row cart-total-final">
+          <span>Total estimado</span>
+          <strong id="cart-total">$0</strong>
+        </div>
+        <div class="cart-transfer-callout">
+          Abonando por transferencia en el checkout: <strong id="cart-transfer-total">$0</strong> (15% OFF)
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary cart-checkout-btn" id="open-checkout-btn" disabled>
+        FINALIZAR COMPRA
+      </button>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       PASARELA DE PAGO FICTICIA (CHECKOUT DEMO)
+  ============================================================ -->
+  <div class="modal-backdrop" id="checkout-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal-card modal-card--checkout">
+      <button type="button" class="modal-close" id="checkout-close" aria-label="Cerrar checkout">&times;</button>
+
+      <!-- Paso 1: Formulario Checkout -->
+      <div id="checkout-form-view">
+        <div class="checkout-header">
+          <span class="demo-pill">SIMULACIÓN INTERACTIVA</span>
+          <h3 id="checkout-title">Finalizar Compra</h3>
+          <p>Completá tus datos y elegí el medio de pago para simular el pedido.</p>
+        </div>
+
+        <form id="checkout-form" class="checkout-form">
+          <div class="checkout-section">
+            <h4>1. Datos del comprador y envío</h4>
+            <div class="checkout-grid-2">
+              <div class="form-group">
+                <label for="co-name">Nombre y Apellido *</label>
+                <input type="text" id="co-name" required placeholder="Ej. Juan Pérez">
+              </div>
+              <div class="form-group">
+                <label for="co-dni">DNI / CUIT *</label>
+                <input type="text" id="co-dni" required placeholder="Ej. 35.123.456">
+              </div>
+              <div class="form-group">
+                <label for="co-email">Email *</label>
+                <input type="email" id="co-email" required placeholder="tuemail@ejemplo.com">
+              </div>
+              <div class="form-group">
+                <label for="co-phone">WhatsApp *</label>
+                <input type="tel" id="co-phone" required placeholder="Ej. 11 5555-4444">
+              </div>
+              <div class="form-group">
+                <label for="co-province">Provincia *</label>
+                <select id="co-province" required>
+                  <option value="CABA">CABA</option>
+                  <option value="GBA">GBA</option>
+                  <option value="Buenos Aires Interior">Buenos Aires (Interior)</option>
+                  <option value="Córdoba">Córdoba</option>
+                  <option value="Santa Fe">Santa Fe / Rosario</option>
+                  <option value="Mendoza">Mendoza</option>
+                  <option value="Tucumán">Tucumán</option>
+                  <option value="Santiago del Estero">Santiago del Estero</option>
+                  <option value="Salta / Jujuy">Salta / Jujuy</option>
+                  <option value="Entre Ríos / Corrientes">Entre Ríos / Corrientes</option>
+                  <option value="Patagonia">Patagonia</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="co-address">Dirección y Localidad *</label>
+                <input type="text" id="co-address" required placeholder="Ej. Av. Colón 1250, Córdoba">
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-section">
+            <h4>2. Medio de pago</h4>
+            <div class="payment-methods" role="radiogroup" aria-label="Seleccionar medio de pago">
+              <label class="pay-method-card">
+                <input type="radio" name="payMethod" value="transferencia" checked>
+                <div>
+                  <strong>Transferencia Bancaria</strong>
+                  <span>15% OFF automático aplicado</span>
+                </div>
+                <span class="pay-tag pay-tag--green">-15%</span>
+              </label>
+
+              <label class="pay-method-card">
+                <input type="radio" name="payMethod" value="tarjeta">
+                <div>
+                  <strong>Tarjeta de Crédito</strong>
+                  <span>Hasta 6 cuotas sin interés</span>
+                </div>
+                <span class="pay-tag">Cuotas</span>
+              </label>
+
+              <label class="pay-method-card">
+                <input type="radio" name="payMethod" value="mercadopago">
+                <div>
+                  <strong>Mercado Pago</strong>
+                  <span>Dinero en cuenta o tarjetas</span>
+                </div>
+                <span class="pay-tag">MP</span>
+              </label>
+            </div>
+
+            <div class="installments-box" id="co-installments-box" hidden>
+              <label for="co-installments">Seleccioná las cuotas:</label>
+              <select id="co-installments">
+                <option value="1">1 pago sin interés</option>
+                <option value="3">3 cuotas sin interés</option>
+                <option value="6" selected>6 cuotas sin interés</option>
+              </select>
+            </div>
+
+            <label class="caba-install-check" id="co-caba-install-box">
+              <input type="checkbox" id="co-caba-install">
+              <div>
+                <strong>🔧 Estoy en CABA y quiero cotizar instalación profesional</strong>
+                <span>Al confirmar el pedido te dejamos el acceso directo por WhatsApp para coordinar turno de colocación.</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="checkout-summary-bar">
+            <div>
+              <span class="co-summary-label">Total a pagar (<span id="co-method-label">Transferencia 15% OFF</span>):</span>
+              <strong class="co-summary-total" id="co-final-total">$0</strong>
+              <span class="co-summary-note" id="co-installment-note"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">CONFIRMAR PEDIDO (SIMULACIÓN)</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Paso 2: Confirmación de compra simulada -->
+      <div id="checkout-success-view" hidden>
+        <div class="success-box">
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <span class="demo-pill">Vista de demostración - Pasarela de pago simulada</span>
+          <h3>¡Pedido confirmado con éxito!</h3>
+          <p class="success-order-num">Orden N° <strong id="success-order-id">#IM-2026-0001</strong></p>
+          <div class="success-details" id="success-details"></div>
+
+          <div class="success-caba-box" id="success-caba-install-box" hidden>
+            <strong>🔧 ¿Querés coordinar la instalación en CABA?</strong>
+            <p>Como tu pedido es en CABA, podés coordinar la colocación profesional con nuestro equipo técnico.</p>
+            <a
+              href="https://api.whatsapp.com/send/?phone=5491172193223"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp-lg"
+              id="success-wa-install-btn"
+            >
+              Cotizar con instalación por WhatsApp
+            </a>
+          </div>
+
+          <button type="button" class="btn btn-primary" id="success-done-btn">Volver a la tienda</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BOTÓN FLOTANTE DE WHATSAPP + CHATBOT ASISTENTE
+  ============================================================ -->
+  <div class="floating-actions" aria-label="Canales de atención rápida">
+    <button type="button" class="fab-chat" id="chatbot-toggle" aria-label="Abrir asistente virtual" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span class="fab-label">Asistente</span>
+    </button>
+
+    <a
+      href="https://api.whatsapp.com/send/?phone=5491172193223&text=Hola!%20Estoy%20viendo%20la%20tienda%20online%20de%20Importado%20Multimedia%20y%20quiero%20asesoramiento"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fab-whatsapp"
+      aria-label="Chatear por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.117 1.522 5.852L.057 23.571a.75.75 0 0 0 .921.922l5.733-1.462A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.712 9.712 0 0 1-4.962-1.362l-.355-.213-3.685.94.979-3.578-.233-.368A9.712 9.712 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/>
+      </svg>
+      <span class="fab-label">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Ventana del Chatbot Asistente -->
+  <section class="chatbot-widget" id="chatbot-widget" hidden aria-hidden="true" aria-label="Asistente virtual de Importado Multimedia">
+    <div class="chatbot-head">
+      <div class="chatbot-head-info">
+        <span class="chatbot-status-dot" aria-hidden="true"></span>
+        <div>
+          <strong>Asistente Importado</strong>
+          <span>Respuestas al instante · Demo</span>
+        </div>
+      </div>
+      <button type="button" class="chatbot-close" id="chatbot-close" aria-label="Cerrar asistente">&times;</button>
+    </div>
+
+    <div class="chatbot-messages" id="chatbot-messages">
+      <div class="chat-msg chat-msg--bot">
+        ¡Hola! 👋 Soy el asistente de <strong>Importado Multimedia</strong>. ¿En qué te ayudo hoy? Podés consultarme por compatibilidad, envíos a tu provincia, instalación o el 15% OFF por transferencia.
+      </div>
+    </div>
+
+    <div class="chatbot-quick-chips" id="chatbot-chips">
+      <button type="button" class="chat-chip" data-chat-q="¿Sirve para mi auto?">¿Sirve para mi auto?</button>
+      <button type="button" class="chat-chip" data-chat-q="¿Cómo se instala?">¿Cómo se instala?</button>
+      <button type="button" class="chat-chip" data-chat-q="¿Cuánto sale el envío?">¿Cuánto sale el envío?</button>
+      <button type="button" class="chat-chip" data-chat-q="¿Cómo aplico el 15% OFF?">15% OFF y cuotas</button>
+    </div>
+
+    <form class="chatbot-input-row" id="chatbot-form">
+      <input type="text" id="chatbot-input" placeholder="Escribí tu consulta (ej. Amarok, envío)..." autocomplete="off">
+      <button type="submit" aria-label="Enviar consulta">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Toast notifications -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
