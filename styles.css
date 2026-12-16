@@ -34,12 +34,16 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   font-family: var(--font-body);
   background: var(--black);
   color: var(--white);
+  max-width: 100%;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
@@ -1572,6 +1576,7 @@ button { cursor: pointer; }
   right: 0;
   width: min(440px, 100vw);
   height: 100vh;
+  height: 100dvh;
   background: var(--black-2);
   border-left: 1px solid rgba(255, 255, 255, .12);
   z-index: 2100;
@@ -2407,12 +2412,63 @@ button { cursor: pointer; }
 
 @media (max-width: 768px) {
   body {
-    padding-bottom: 4.5rem;
+    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .container {
+    width: min(1240px, 94vw);
+  }
+
+  input, select, textarea {
+    font-size: 16px !important; /* Evita zoom automático en iPhone Safari */
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+    padding: .82rem 1.1rem;
+  }
+
+  .promo-topbar {
+    padding: .45rem .6rem;
   }
 
   .promo-topbar-inner {
-    font-size: .72rem;
-    gap: .3rem .5rem;
+    font-size: .7rem;
+    gap: .25rem .5rem;
+  }
+
+  .promo-sep {
+    display: none;
+  }
+
+  .header-inner {
+    min-height: 62px;
+    gap: .5rem;
+  }
+
+  .logo-img {
+    height: 36px;
+  }
+
+  .nav {
+    top: 62px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 2.8rem 0 2.5rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 8.4vw, 3rem);
+    line-height: 1;
+    overflow-wrap: break-word;
+  }
+
+  .hero-sub {
+    font-size: .95rem;
+    margin-bottom: 1.5rem;
   }
 
   .hero-actions .btn {
@@ -2421,12 +2477,40 @@ button { cursor: pointer; }
 
   .hero-mini-stats {
     width: 100%;
-    justify-content: space-between;
-    gap: .75rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .6rem;
+    padding: .75rem .85rem;
+    text-align: center;
+  }
+
+  .hero-stat strong {
+    font-size: 1.05rem;
+  }
+
+  .hero-stat span {
+    font-size: .68rem;
   }
 
   .hero-stat-divider {
     display: none;
+  }
+
+  .trust-strip-grid {
+    gap: .6rem;
+  }
+
+  .trust-strip-item {
+    padding: .3rem .25rem;
+    gap: .55rem;
+  }
+
+  .trust-strip-item strong {
+    font-size: .88rem;
+  }
+
+  .trust-strip-item span {
+    font-size: .7rem;
   }
 
   .catalog-tabs {
@@ -2439,20 +2523,151 @@ button { cursor: pointer; }
 
   .cat-tab {
     flex-shrink: 0;
+    font-size: .84rem;
+    padding: .48rem .85rem;
   }
 
   .catalog-search-box {
     max-width: none;
+    min-width: 0;
     width: 100%;
+  }
+
+  /* 2 COLUMNAS EN MÓVIL PARA MOSTRAR PANTALLAS DE A DOS */
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65rem;
+  }
+
+  .product-media {
+    aspect-ratio: 4 / 3;
+    padding: .55rem;
+  }
+
+  .product-badge {
+    top: .4rem;
+    left: .4rem;
+    font-size: .56rem;
+    padding: .18rem .4rem;
+    max-width: calc(100% - .8rem);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .product-body {
+    padding: .7rem;
+  }
+
+  .product-cat {
+    font-size: .6rem;
+    margin-bottom: .2rem;
+  }
+
+  .product-title {
+    font-size: 1rem;
+    line-height: 1.12;
+    margin-bottom: .3rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .product-compat {
+    font-size: .72rem;
+    line-height: 1.3;
+    margin-bottom: .6rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .product-pricing {
+    padding: .55rem;
+    margin-bottom: .6rem;
+  }
+
+  .price-list-row {
+    font-size: .68rem;
+  }
+
+  .price-transfer-val {
+    font-size: 1.18rem;
+  }
+
+  .price-transfer-tag {
+    font-size: .6rem;
+  }
+
+  .price-installments {
+    font-size: .66rem;
+    margin-top: .2rem;
   }
 
   .product-actions {
     grid-template-columns: 1fr;
+    gap: .4rem;
+  }
+
+  .btn-card-add {
+    font-size: .76rem;
+    padding: .55rem .45rem;
+  }
+
+  .btn-card-details {
+    font-size: .72rem;
+    padding: .48rem .45rem;
+  }
+
+  /* Evitar recortes en el recuadro 16:9 de Video IA en iPhone */
+  .ai-player-screen {
+    aspect-ratio: auto;
+    min-height: 240px;
+    padding: 1.35rem 1rem 1rem;
+  }
+
+  .ai-screen-desc {
+    font-size: .82rem;
+    margin-bottom: 1rem;
+  }
+
+  /* Modales y Carrito cómodos en iPhone */
+  .modal-card {
+    padding: 1.2rem;
+    max-height: 90dvh;
+  }
+
+  .pm-media {
+    min-height: 160px;
+    padding: 1rem;
+  }
+
+  .pm-title {
+    font-size: 1.45rem;
+  }
+
+  .pm-actions .btn {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .cart-drawer-footer {
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .checkout-summary-bar .btn {
+    width: 100%;
+  }
+
+  .caba-install-banner .btn-whatsapp-sm {
+    width: 100%;
   }
 
   .floating-actions {
     right: .85rem;
-    bottom: .85rem;
+    bottom: calc(.85rem + env(safe-area-inset-bottom, 0px));
   }
 
   .fab-label {
@@ -2468,8 +2683,10 @@ button { cursor: pointer; }
   }
 
   .chatbot-widget {
-    right: .85rem;
-    bottom: 7.5rem;
+    right: .75rem;
+    left: .75rem;
+    width: auto;
+    bottom: calc(7.4rem + env(safe-area-inset-bottom, 0px));
   }
 }
 
